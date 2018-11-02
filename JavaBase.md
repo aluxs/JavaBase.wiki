@@ -80,5 +80,5 @@ Java ME
 　　 Java ME（Java Platform，Micro Edition）。这个版本以前称为J2ME，也叫K-JAVA。Java ME 为在移动设备和嵌入式设备（比如手机、PDA、电视机顶盒和打印机）上运行的应用程序提供一个健壮且灵活的环境。Java ME 包括灵活的用户界面、健壮的安全模型、许多内置的网络协议以及对可以动态下载的连网和离线应用程序的丰富支持。基于Java ME 规范的应用程序只需编写一次，就可以用于许多设备，而且可以利用每个设备的本机功能。
 
 #### Java 运行环境：
-[JDK](https://github.com/aluxs/Concurrent/wiki/JDK)
+[JDK](https://github.com/aluxs/JavaBase/wiki/JDK)
 
